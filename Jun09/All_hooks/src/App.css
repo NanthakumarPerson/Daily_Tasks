@@ -1,0 +1,173 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  padding: 20px;
+}
+
+input {
+  display: block;
+  width: 250px;
+  padding: 10px;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.bubble {
+  background: rgb(255, 255, 255);
+  border-radius: 14px;
+  padding: 10px 15px;
+  overflow-wrap: break-word;
+}
+
+.stats {
+  display: flex;
+  gap: 40px;
+  margin: 20px 0;
+}
+
+.employee-card {
+  background: #c2c5b3;
+  border-radius: 18px;
+  padding: 15px;
+  margin-top: 15px;
+
+  max-width: 500px;
+  width: 100%;
+
+  overflow-wrap: break-word;
+}
+
+.name-bubble {
+  background: rgb(189, 221, 248);
+
+  border-radius: 14px;
+
+  padding: 10px 15px;
+
+  display: block;
+
+  width: fit-content;
+
+  max-width: 300px;
+
+  overflow-wrap: break-word;
+}
+
+.info-row {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 15px;
+
+  margin-top: 10px;
+}
+
+.details-bubble {
+  border-radius: 14px;
+
+  padding: 10px 15px;
+
+  flex: 1;
+
+  overflow-wrap: break-word;
+}
+
+.delete-btn {
+  background: #f4482d;
+
+  color: white;
+
+  border-radius: 12px;
+
+  padding: 10px 15px;
+
+  cursor: pointer;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+}
+
+.nav-btn {
+  background-color: #0172B0;
+
+  color: white;
+
+  text-decoration: none;
+
+  padding: 10px 20px;
+
+  border-radius: 12px;
+
+  font-weight: bold;
+
+  min-width: 120px;
+
+  text-align: center;
+
+  transition: 0.3s;
+}
+
+.nav-btn:hover {
+  background-color: #015a8c;
+}
+
+.form-container {
+  overflow: hidden;
+
+  max-height: 0;
+
+  opacity: 0;
+
+  transition:
+        all 0.4s ease;
+
+}
+
+.form-container.open {
+  max-height: 300px;
+
+  opacity: 1;
+}
+
+.form-card {
+  width: 450px;
+
+  background: rgb(255, 255, 255);
+
+  padding: 20px;
+
+  border-radius: 16px;
+
+  margin-top: 15px;
+
+  box-shadow:
+    0 2px 8px
+    rgba(0,0,0,0.1);
+}
+
+.top-controls {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 20px;
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast Application</title>
+    <link rel="stylesheet" href="weather.css">
+</head>
+<body>
+
+    <div class="weather-card">
+        <div class="section-selector">
+            <select id="citySelect">
+                <option value="" disabled selected>Select a Location</option>
+                <optgroup label="India">
+                    <option value="mumbai">Mumbai</option>
+                    <option value="delhi">Delhi</option>
+                    <option value="bangalore">Bangalore</option>
+                </optgroup>
+                <optgroup label="USA">
+                    <option value="newyork">New York</option>
+                    <option value="losangeles">Los Angeles</option>
+                    <option value="chicago">Chicago</option>
+                </optgroup>
+            </select>
+        </div>
+
+        <div class="section-datetime">
+            <span id="dateTime">Waiting for selection...</span>
+        </div>
+
+        <div class="section-main-weather">
+            <div class="weather-icon" id="weatherIcon">🌤️</div>
+            <div class="temperature" id="currentTemp">--°C</div>
+            <div class="condition" id="weatherCondition">Please Select A City</div>
+            
+            <div class="temp-range">
+                <div class="range-box">Max: <span id="maxTemp">--°C</span></div>
+                <div class="range-box">Min: <span id="minTemp">--°C</span></div>
+            </div>
+        </div>
+
+        <button class="view-more-btn" id="toggleBtn">View More</button>
+
+        <div class="section-extra-details collapsed" id="extraDetails">
+            <div class="detail-box wind-box">
+                <span class="detail-label">Wind</span>
+                <span class="detail-value" id="windSpeed">-- km/h</span>
+            </div>
+            <div class="detail-box feels-box">
+                <span class="detail-label">Feels Like</span>
+                <span class="detail-value" id="feelsLike">--°C</span>
+            </div>
+            <div class="detail-box humidity-box">
+                <span class="detail-label">Humidity</span>
+                <span class="detail-value" id="humidity">--%</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="weather.js"></script>
+</body>
+</html>

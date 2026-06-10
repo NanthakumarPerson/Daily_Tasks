@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast Mockup</title>
+    <link rel="stylesheet" href="weather.css">
+</head>
+<body>
+ 
+    <div class="weather-container">
+        <div class="selector-group">
+            <select id="citySelect">
+                <option value="" disabled selected>Select City</option>
+                <optgroup label="India">
+                    <option value="mumbai">Mumbai</option>
+                    <option value="delhi">Delhi</option>
+                    <option value="bangalore">Bangalore</option>
+                </optgroup>
+                <optgroup label="USA">
+                    <option value="newyork">New York</option>
+                    <option value="losangeles">Los Angeles</option>
+                    <option value="chicago">Chicago</option>
+                </optgroup>
+            </select>
+        </div>
+
+        <div class="date-time" id="dateTime">Mon, 12:45 PM</div>
+
+        <div class="main-weather">
+            <div class="weather-icon" id="weatherIcon">☀️</div>
+            <div class="temperature" id="currentTemp">--°C</div>
+            <div class="condition" id="weatherCondition">Please select a city</div>
+            
+            <div class="temp-range">
+                <span>Max: <strong id="maxTemp">--°C</strong></span>
+                <span>Min: <strong id="minTemp">--°C</strong></span>
+            </div>
+        </div>
+
+        <button class="view-more-btn" id="toggleBtn">View More</button>
+
+        <div class="extra-details collapsed" id="extraDetails">
+            <div class="detail-item">
+                <span class="detail-label">Wind</span>
+                <span class="detail-value" id="windSpeed">-- km/h</span>
+            </div>
+            <div class="detail-item">
+                <span class="detail-label">Feels Like</span>
+                <span class="detail-value" id="feelsLike">--°C</span>
+            </div>
+            <div class="detail-item">
+                <span class="detail-label">Humidity</span>
+                <span class="detail-value" id="humidity">--%</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="weather.js"></script>
+</body>
+</html>
